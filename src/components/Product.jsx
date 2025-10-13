@@ -12,7 +12,7 @@ import Tab from "react-bootstrap/Tab";
 import Tabs from "react-bootstrap/Tabs";
 
 import ProductImgOne from "../assets/images/Mens/five.jpg";
-import ProductImgTwo from "../assets/images/Mens/six.jpg";
+import ProductImgTwo from "../assets/images/six.jpg";
 import ProductImgThree from "../assets/images/Mens/seven.jpg";
 
 const Product = () => {
